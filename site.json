@@ -1,0 +1,70 @@
+{
+  "appName": "Learn English",
+  "tagline": "",
+  "description": "",
+  "features": [],
+  "languages": [
+    "en"
+  ],
+  "companyName": "MAILAIMA AI",
+  "companyAddress": "",
+  "contactEmail": "sieuthanhai@proton.me",
+  "dataCollected": "",
+  "thirdParties": [
+    "Google AdMob",
+    "Meta Audience Network",
+    "AppLovin MAX",
+    "Firebase Crashlytics",
+    "Firebase Performance Monitoring"
+  ],
+  "noThirdParties": false,
+  "childrenDirected": false,
+  "hasSubscription": false,
+  "effectiveDate": "",
+  "accentColor": "",
+  "figmaUrl": "",
+  "extraNotes": "",
+  "storeUrl": null,
+  "packageName": "com.ai.sudtio.edu.english.learning",
+  "store": "Google Play",
+  "platform": "android",
+  "siteUrl": null,
+  "hosting": null,
+  "images": [
+    {
+      "file": "assets/img/home.webp",
+      "source": "design",
+      "screen": "S-07-practice"
+    },
+    {
+      "file": "assets/img/talk.webp",
+      "source": "design",
+      "screen": "S-09-conversation"
+    },
+    {
+      "file": "assets/img/report.webp",
+      "source": "design",
+      "screen": "S-10-report"
+    },
+    {
+      "file": "assets/img/cards.webp",
+      "source": "design",
+      "screen": "S-12-flashcards"
+    },
+    {
+      "file": "assets/img/notes.webp",
+      "source": "design",
+      "screen": "S-13-mistake-notebook"
+    },
+    {
+      "file": "assets/img/words.webp",
+      "source": "design",
+      "screen": "S-14-saved-words"
+    },
+    {
+      "file": "assets/img/progress.webp",
+      "source": "design",
+      "screen": "S-15-progress"
+    }
+  ]
+}
