@@ -6,9 +6,9 @@
   "languages": [
     "en"
   ],
-  "companyName": "MAILAIMA AI",
+  "companyName": "STC AI",
   "companyAddress": "",
-  "contactEmail": "sieuthanhai@proton.me",
+  "contactEmail": "ismailamahama2020@gmail.com",
   "dataCollected": "",
   "thirdParties": [
     "Google AdMob",
@@ -28,8 +28,8 @@
   "packageName": "com.ai.sudtio.edu.english.learning",
   "store": "Google Play",
   "platform": "android",
-  "siteUrl": null,
-  "hosting": null,
+  "siteUrl": "https://learnenglish-withai.vercel.app",
+  "hosting": "vercel",
   "images": [
     {
       "file": "assets/img/home.webp",
