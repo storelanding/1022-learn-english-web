@@ -62,6 +62,9 @@ details[open] summary{color:var(--purple)}
 .cta{text-align:center;background:var(--purple);padding-inline:5%}
 .cta img{border:2px solid white;border-radius:20px;margin-bottom:18px}
 .cta,.cta p,.cta a{color:white}
+.cta .button{background:white;color:var(--purple);margin-top:8px}
+.cta .button:hover{background:#ece5ff;color:var(--purple)}
+.hero .secondary{margin-left:6px}
 footer .wrap{align-items:flex-start;padding:56px 0;flex-wrap:wrap}
 footer a:not(.brand){display:block;margin:7px 0}
 .legal section{margin:44px 0}
